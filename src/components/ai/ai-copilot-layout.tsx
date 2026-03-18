@@ -21,7 +21,7 @@ export function AICopilotPanel() {
         onClick={() => setIsOpen(false)}
       />
       {/* Panel */}
-      <div className="fixed inset-y-0 right-0 z-40 hidden md:flex">
+      <div className="fixed inset-y-0 right-0 z-40 hidden md:flex h-dvh">
         <AICopilot />
       </div>
     </>
